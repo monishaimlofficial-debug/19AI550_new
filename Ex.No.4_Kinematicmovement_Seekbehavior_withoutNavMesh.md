@@ -1,6 +1,6 @@
 # Ex.No: 4  Implementation of Kinematic movement -seek and Flee behavior in Unity
-### DATE:                                                                            
-### REGISTER NUMBER : 
+### DATE: 16/12/26                                                                      
+### REGISTER NUMBER : 212223240097
 ### AIM: 
 To write a program to simulate the process of seek and Flee behavior in Unity without NavigationMeshAgent. 
 ### Algorithm:
@@ -45,34 +45,6 @@ public class seekScript : MonoBehaviour
         if (target == null) return;  // Exit if no target is assigned
 
         // Calculate the desired direction
-        Vector3 direction = (target.position - transform.position).normalized;
-
-        // Move the object towards the target
-        transform.position += direction * speed * Time.deltaTime;
-    }
-}
-```
-```
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
-
-public class fleeScript : MonoBehaviour
-{
-    // Start is called before the first frame update
-    public Transform target;  // The object to seek
-    public float speed = 5f;  // Movement speed
-    void Start()
-    {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        if (target == null) return;  // Exit if no target is assigned
-
-        // Calculate the desired direction
         Vector3 direction = (transform.position-target.position).normalized;
 
         // Move the object towards the target
@@ -82,13 +54,12 @@ public class fleeScript : MonoBehaviour
 ```
 ### Output:
 
+<img width="1917" height="1075" alt="Screenshot 2026-10-29 232000" src="https://github.com/user-attachments/assets/953ac178-dd2b-4d4a-9da8-ead23eed46a5" />
 
-
-
-
-
-
+<img width="1227" height="756" alt="Screenshot 2026-10-29 232023" src="https://github.com/user-attachments/assets/6be55471-a05e-4cab-9e13-e6a5cdf72758" />
 
 
 ### Result:
 Thus the simple seek behavior was implemented successfully.
+
+
