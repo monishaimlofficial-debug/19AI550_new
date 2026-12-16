@@ -50,11 +50,9 @@ public class PlayerJump : MonoBehaviour
 ### Output:
 
 
+<img width="1915" height="1078" alt="Screenshot 2026-10-30 180629" src="https://github.com/user-attachments/assets/507908fd-746b-4806-8a4a-57ad8d81277d" />
 
-
-
-
-
+<img width="1076" height="677" alt="Screenshot 2026-10-30 180656" src="https://github.com/user-attachments/assets/05c289ae-b287-42f4-a1b4-b82548ca6dbd" />
 
 
 ### Result:
